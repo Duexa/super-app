@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Süper App 😈</title>
+</head>
+<body style="background:black;color:white;text-align:center;">
+
+<h1>😈 Süper App</h1>
+
+<input id="input" placeholder="Bir şey yaz...">
+<button onclick="gonder()">Gönder</button>
+
+<div id="chat"></div>
+
+<script>
+function gonder() {
+  let t = document.getElementById("input").value.toLowerCase();
+  let c = document.getElementById("chat");
+
+  c.innerHTML += "<p>Sen: " + t + "</p>";
+
+  let cevaplar = ["Selam 😎","Naber 😄","İlginç 🤔","Devam et","Güzelmiş"];
+
+  let cevap = cevaplar[Math.floor(Math.random()*cevaplar.length)];
+
+  setTimeout(() => {
+    c.innerHTML += "<p>Bot: " + cevap + "</p>";
+  }, 500);
+}
+</script>
+
+</body>
+</html>
